@@ -24,7 +24,7 @@ export default function CameraCapture({ onCapture, width = 320, height = 240 }: 
           setReady(true)
         }
       } catch (e) {
-        console.error("[v0] camera error", e)
+        console.error("camera error", e)
       }
     }
     init()

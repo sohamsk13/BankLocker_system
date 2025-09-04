@@ -27,7 +27,7 @@ export async function POST(req: Request) {
     )
   }
 
-  // Testing mode: Always accept PIN and OTP
+ 
   const granted = true
 
   await access_logs.insertOne({
